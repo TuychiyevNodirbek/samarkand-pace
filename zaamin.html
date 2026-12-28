@@ -1,0 +1,179 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><style>[hidden]{display:none!important}</style>
+<title>Темп Zaamin Ultra</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sofia+Sans+Extra+Condensed:wght@600;800&family=Sofia+Sans:wght@400;600;700&display=swap">
+<style>
+/* Layout: a mountain road read left to right. Goal on top, the full-width ridge as the hero, then sections down the page like kilometre posts */
+:root{--bg:#edf2f0;--surface:#fff;--ink:#14261f;--ink2:#46594f;--line:#cfdad5;--field:#f6f9f8;
+--ridge:#173f33;--ridge2:#235646;--on:#f2f8f5;--on2:#b4cec3;--up:#e8638a;--down:#58b4d1;--flat:#7f9c90;--gel:#f4c542;
+--accent:#17614a;--accent-ink:#fff;--soft:#dbe9e3;--bad:#b3264f;
+--disp:"Sofia Sans Extra Condensed","Arial Narrow","Roboto Condensed",sans-serif;--body:"Sofia Sans","Segoe UI",system-ui,sans-serif}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0e1814;--surface:#16231d;--ink:#e6f0eb;--ink2:#a5bab0;--line:#2a3c34;--field:#0f1b16;--ridge:#12352a;--ridge2:#1d4a3b;--accent:#7fd1b0;--accent-ink:#0c231a;--soft:#1e3a2f;--bad:#ff8fb0;color-scheme:dark}}
+:root[data-theme=dark]{--bg:#0e1814;--surface:#16231d;--ink:#e6f0eb;--ink2:#a5bab0;--line:#2a3c34;--field:#0f1b16;--ridge:#12352a;--ridge2:#1d4a3b;--accent:#7fd1b0;--accent-ink:#0c231a;--soft:#1e3a2f;--bad:#ff8fb0;color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 var(--body)}
+.w{max-width:1080px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+h1,h2,h3,p{margin:0}h1,h2,.big,.post{font-family:var(--disp);font-weight:800;line-height:1;text-wrap:balance}
+h1{font-size:clamp(46px,9vw,88px);text-transform:uppercase}h2{font-size:34px}h3{font-size:16px;font-weight:700}
+.sub{color:var(--ink2);max-width:62ch}small,.sm{font-size:14px;color:var(--ink2)}
+header{padding-block:28px 24px;display:grid;gap:14px}
+button,input,select{font:inherit;color:inherit}
+button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible,a:focus-visible{outline:3px solid var(--down);outline-offset:2px}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.b{border:1px solid var(--line);background:var(--surface);border-radius:4px;padding:8px 14px;cursor:pointer;font-weight:600}
+.b:hover{border-color:var(--accent)}.b[aria-pressed=true]{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
+#dist .b{font:800 26px/1 var(--disp);padding:9px 16px}
+.top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px;padding-block:4px 28px;align-items:start}
+.stack{display:grid;gap:12px;min-width:0}
+label{display:grid;gap:4px;font-size:14px;font-weight:600;min-width:0}
+input,select{width:100%;min-width:0;background:var(--field);border:1px solid var(--line);border-radius:4px;padding:9px 11px;font-size:16px;font-weight:400}
+#target{font:800 44px/1 var(--disp);padding:8px 12px}
+input[aria-invalid=true]{border-color:var(--bad)}
+.g2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.g4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.big{font-size:clamp(80px,15vw,140px);line-height:.85;font-variant-numeric:tabular-nums}
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;border-top:3px solid var(--ink);padding-top:10px}
+.facts b{display:block;font:800 28px/1.1 var(--disp);font-variant-numeric:tabular-nums}.bad{color:var(--bad)}
+summary{cursor:pointer;font-weight:600;color:var(--accent)}details>.g2{margin-top:12px}
+.ridge{background:var(--ridge);color:var(--on);padding-block:26px 20px}.ridge .w{display:grid;gap:12px;position:relative}
+.ridge .sm{color:var(--on2)}.ridge .b{background:transparent;border-color:var(--ridge2)}
+.leg{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:14px;color:var(--on2)}.leg i{display:inline-block;width:11px;height:11px;margin-right:6px}
+#ch{position:relative}#ch svg{display:block;width:100%}#ch text{font-family:var(--body);font-size:12px;fill:var(--on2)}#ch text.pc{font:800 19px var(--disp);fill:var(--on)}
+#tip{position:absolute;top:34px;background:var(--surface);color:var(--ink);padding:9px 12px;border-radius:4px;font-size:14px;line-height:1.4;pointer-events:none;width:190px}
+nav{position:sticky;top:env(safe-area-inset-top,0px);background:var(--bg);border-bottom:1px solid var(--line);z-index:5}
+nav .w{display:flex;gap:4px;overflow-x:auto}nav button{border:0;background:none;padding:13px 12px;font-weight:600;cursor:pointer;white-space:nowrap;color:var(--ink2)}nav button:hover{color:var(--ink)}
+section{padding-block:36px 8px;scroll-margin-top:52px;display:grid;gap:16px}
+.legs{border-top:1px solid var(--line)}.lg{display:grid;grid-template-columns:86px minmax(0,1fr) 84px 104px;gap:14px;padding:12px 0;border-bottom:1px solid var(--line);align-items:start}
+.post{font-size:25px;background:var(--accent);color:var(--accent-ink);text-align:center;padding:7px 4px 5px;border-radius:3px}
+.lg .n{font:800 26px/1.1 var(--disp);text-align:right;font-variant-numeric:tabular-nums}
+.up{border-bottom:3px solid var(--up)}.down{border-bottom:3px solid var(--down)}.flat{border-bottom:3px solid var(--flat)}
+.tb{overflow-x:auto;background:var(--surface);border:1px solid var(--line);border-radius:4px}
+table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}th,td{padding:8px 12px;text-align:left;border-bottom:1px solid var(--line);white-space:nowrap}th{font-size:13px;color:var(--ink2)}tr:last-child td{border:0}tr.k td{background:var(--soft);font-weight:600}
+td i{display:inline-block;width:9px;height:9px;margin-right:8px}
+pre{margin:0;overflow-x:auto;background:var(--surface);border:1px dashed var(--ink2);border-radius:4px;padding:16px;font:14px/1.5 ui-monospace,Consolas,monospace}
+.cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 32px}
+ul{margin:0;padding-left:20px}a{color:var(--accent)}
+footer{padding-block:32px 48px;display:grid;gap:12px}footer p{max-width:72ch;margin-top:8px}
+@media(max-width:720px){.top,.cols{grid-template-columns:minmax(0,1fr)}.g4{grid-template-columns:repeat(2,minmax(0,1fr))}.lg{grid-template-columns:66px minmax(0,1fr) 72px;gap:10px}.lg .tot{grid-column:2/4;text-align:left;font:600 14px var(--body);color:var(--ink2)}.post{font-size:20px}}
+.races{display:flex;gap:4px;border-bottom:1px solid var(--line)}
+.races a{padding:10px 14px;font-weight:600;color:var(--ink2);text-decoration:none;border-bottom:3px solid transparent;margin-bottom:-1px}
+.races a:hover{color:var(--ink)}.races a[aria-current]{color:var(--ink);border-bottom-color:var(--accent)}
+</style>
+</head><body>
+<div class="w"><header>
+<div class="races" role="navigation" aria-label="Забег"><a href="./">Самарканд</a><a href="zaamin.html" aria-current="page">Заамин</a></div>
+<p class="sub">Zaamin Ultra, 5–6 июня 2027, Зааминский национальный парк</p>
+<h1>Темп через перевал</h1>
+<p class="sub">Задай цель или недавний результат. Калькулятор разложит время по подъёмам и спускам, посчитает питание и соберёт карточку на забег.</p>
+<div class="row" id="dist" role="group" aria-label="Дистанция"></div></header>
+<div class="top"><div class="stack">
+<div class="row" role="group" aria-label="Режим"><button class="b" id="mGoal">Цель</button><button class="b" id="mPred">Прогноз по результату</button></div>
+<div id="goal" class="stack"><label for="target">Время на финише<input id="target" inputmode="numeric" autocomplete="off"></label><small id="tHint"></small><div class="row" id="chips"></div></div>
+<div id="pred" class="stack" hidden><div class="g2"><label for="rd">Дистанция результата<select id="rd"><option value="5">5 км</option><option value="10">10 км</option><option value="21.0975">21,1 км</option><option value="42.195">42,2 км</option></select></label><label for="rt">Время результата<input id="rt" autocomplete="off"></label></div><small id="pHint"></small></div>
+<details><summary>Стратегия, погода и старт</summary><div class="g2"><label for="strat">Стратегия<select id="strat"><option value="0">Ровное усилие</option><option value="1">Осторожный старт</option><option value="-1">Быстрее на первой половине</option></select></label><label for="temp">Температура днём, °C<input id="temp" type="number" min="0" max="40"></label><label for="start">Время старта<input id="start" type="time"></label></div></details>
+</div><div class="stack"><p class="sm" id="rl"></p><p class="big" id="fin"></p><div class="facts" id="facts"></div><p class="sm" id="cut"></p></div></div></div>
+<div class="ridge"><div class="w"><h2>Профиль и темп по участкам</h2><div class="leg"><span><i style="background:var(--up)"></i>подъём</span><span><i style="background:var(--flat)"></i>ровно</span><span><i style="background:var(--down)"></i>спуск</span><span><i style="border:2px solid var(--on);border-radius:9px"></i>пункт питания</span><span><i style="background:var(--gel);border-radius:9px"></i>гель</span></div><div id="ch"></div><p class="sm" id="cn"></p></div></div>
+<nav aria-label="Разделы"><div class="w"><button data-go="s1">План</button><button data-go="s2">Питание</button><button data-go="s3">По километрам</button><button data-go="s4">Трасса</button><button data-go="s5">Свой GPX</button></div></nav>
+<div class="w">
+<section id="s1"><h2>План по участкам</h2><div class="legs" id="legs"></div><h3>Карточка в карман</h3><pre id="card"></pre><div class="row"><button class="b" id="copy">Скопировать карточку</button><small id="cd" role="status"></small></div></section>
+<section id="s2"><h2>Питание</h2><div class="g4"><label for="kg">Вес, кг<input id="kg" type="number" min="35" max="160"></label><label for="gg">Углеводов в геле, г<input id="gg" type="number" min="10" max="60"></label><label for="gh">Цель, г углеводов в час<input id="gh" type="number" min="20" max="100"></label><label for="sw">Потоотделение<select id="sw"><option value="300">Слабое, 300 мг натрия/ч</option><option value="500">Среднее, 500 мг/ч</option><option value="800">Сильное, 800 мг/ч</option></select></label></div><div class="facts" id="ff"></div><div class="tb"><table><thead><tr><th>Пункт</th><th>С начала</th><th>На часах</th><th>Съесть</th><th>Выпить до следующего</th></tr></thead><tbody id="fr"></tbody></table></div><small id="fn"></small></section>
+<section id="s3"><h2>По километрам</h2><div class="tb"><table><thead><tr><th>Км</th><th>Высота</th><th>Набор / сброс</th><th>Темп</th><th>С начала</th><th>На часах</th></tr></thead><tbody id="kr"></tbody></table></div></section>
+<section id="s4"><h2>О трассе</h2><div class="cols"><div class="stack"><p id="ct"></p><p class="sm">Вся трасса лежит на 1940–2490 м. Пульс при том же темпе будет выше, чем в Ташкенте.</p></div><div class="stack" id="gear"><h3>Обязательно на 50 км</h3><ul><li>заряженный телефон с номером +998 99 363 22 36</li><li>головной убор</li><li>ёмкость для воды</li><li>спасательное одеяло</li><li>свисток</li></ul><p class="sm">Без этого не пустят на старт или дисквалифицируют.</p></div></div></section>
+<section id="s5"><h2>Свой GPX</h2><p class="sub">Официального GPX нет, поэтому высоты здесь приблизительные. Если найдёшь трек этой трассы с часов, загрузи: профиль, темп и питание пересчитаются. Файл остаётся в браузере.</p><div class="row"><label for="gpx" style="max-width:340px">Файл GPX для выбранной дистанции<input type="file" id="gpx" accept=".gpx,.xml"></label><button class="b" id="gr" hidden>Вернуть профиль по умолчанию</button></div><small id="gs" role="status"></small></section>
+<footer><details><summary>Как считается</summary>
+<p><b>Темп на 50 км.</b> Доли времени по участкам взяты из контрольных точек 10 финишёров 2026 года с результатом 5:50–6:55, внутри участка время разложено по уклону. Для финиша медленнее 7:00 раскладка менее точна. На 21, 10 и 5 км темп посчитан только по уклону.</p>
+<p><b>Прогноз.</b> У 13 человек с марафоном 4:15–5:05 в Самарканде 2026 финиш в Заамине 2026 занял в 1,33–1,72 раза больше времени, в середине 1,42. Другие результаты сначала переводятся в марафон по формуле Ригеля. Не уложившиеся в лимит в выборку не попали, поэтому прогноз скорее оптимистичен. Выше 18 °C добавляется 0,4% времени за градус, это грубая оценка.</p>
+<p><b>Профиль.</b> Снят с пешего маршрута Google Карт по дороге R-40. На 50 км выходит ~1470 м набора, организатор указывает 1638 м.</p>
+<p><b>Пункты питания.</b> На 50 км взяты по положению 2026 года. На коротких дистанциях число пунктов официальное, а места примерные.</p></details>
+<details><summary>Источники</summary><ul><li><a href="https://samarkandmarathon.uz/events/zaaminultra2027">Zaamin Ultra 2027, страница организатора</a></li><li><a href="https://samarkandmarathon.uz/results/zaaminultra2026">Результаты Zaamin Ultra 2026</a></li><li><a href="https://worldsmarathons.com/marathon/zaamin-ultra">Схема трассы, World's Marathons</a></li></ul></details></footer></div>
+<script>
+const OUT=[2197,2216,2230,2228,2234,2226,2214,2195,2182,2170,2154,2139,2120,2100,2080,2061,2043,2021,2001,1985,1983,1990,1995,2001,2013,2023,2033,2039,2039,2036,2034,2030,2016,2001,1988,1980,1982,1991,2004,2018,2032,2044,2054,2063,2076,2091,2106,2120,2133,2144,2155,2167,2181,2196,2212,2228,2244,2259,2275,2293,2311,2329,2348,2370,2392,2411,2429,2447,2464,2481,2486,2482,2479,2469,2453,2436,2419,2401,2383,2365,2347,2329,2315,2306,2295,2286,2278,2273,2263,2257,2250,2239,2232,2221,2209,2196,2186,2181,2172,2164,2155,2145,2134,2122,2111,2101,2090,2080,2071,2062,2052,2046,2037,2031,2022,2015,2010,2001,1995,1986,1976,1966,1958,1951,1942,1937]; // elevation every 0.2 km, start to the 25 km turn
+const FR=[0.0398, 0.0392, 0.1103, 0.2507, 0.3351, 0.1048, 0.06, 0.0445, 0.0156], CP=[0,2.5,5,10.5,25,39.5,44.5,47.5,49,50]; // share of time between checkpoints
+const D={
+50:{n:'50 км',L:50,lim:28800,day:'воскресенье, 6 июня',st:'06:00',st26:1,off:1638,def:24600,chips:[21600,22800,24600,25200,27000,28200],aid:[4,7,10,13,16,19,22,25,28,31,34,37,40,43,46,49],
+ seg:[[4,'Спуск с плато','Полкилометра вверх, потом 250 м вниз. Не быстрее плана.'],[7,'Волны внизу','Успокой дыхание и поешь.'],[14,'Подъём на перевал','+500 м, перед верхом до 10%. Крутое иди шагом.'],[25,'Спуск к развороту','Ровный уклон около 5%. Беги легко, без рывков.'],[36,'Обратно на перевал','+550 м. Самый долгий кусок, уже жарко.'],[43,'Спуск с перевала','Короткий частый шаг, береги бёдра.'],[46,'Волны внизу','Последняя еда перед подъёмом.'],[50,'Подъём к финишу','+240 м, потом короткий спуск.']],
+ txt:'25 км туда и 25 обратно по одной дороге. Перевал около 2490 м проходишь дважды, на 14-м и 36-м км. Разворот на 25-м км.'},
+21:{n:'21,1 км',L:21.1,lim:18000,day:'воскресенье, 6 июня',st:'08:00',st26:1,off:759,aid:[4,7,10,14,17,20],
+ seg:[[4,'Спуск с плато','Эти метры придётся набрать в конце.'],[7,'Волны внизу','Ровное усилие.'],[10.55,'Подъём к развороту','Уклон 6–7%, чередуй бег и шаг.'],[14.1,'Спуск обратно','Отпусти ноги, но без рывков.'],[17.1,'Волны внизу','Поешь перед последним подъёмом.'],[21.1,'Подъём к финишу','+240 м, самое тяжёлое место.']],
+ txt:'Туда и обратно по той же дороге, разворот на 10,5 км. До перевала дистанция не доходит.'},
+10:{n:'10 км',L:10,lim:10800,day:'воскресенье, 6 июня',st:'08:15',st26:1,off:391,aid:[4,6,9],seg:[[4,'Спуск с плато','Держи себя: обратно всё это вверх.'],[6,'Низ и разворот','Небольшой бугор.'],[10,'Подъём к финишу','+250 м. На крутом шагом.']],txt:'Почти весь путь туда вниз, обратно вверх. Разворот на 5-м км.'},
+5:{n:'5 км',L:5,lim:5400,day:'суббота, 5 июня',st:'09:00',off:202,aid:[4],seg:[[2.5,'Вниз к развороту','Спокойно, силы нужны обратно.'],[5,'Вверх к финишу','Почти всё в подъём.']],txt:'Вниз до 2,5 км и обратно вверх. Дистанция проходит в субботу.'}};
+const $=i=>document.getElementById(i),pad=x=>String(x).padStart(2,'0'),kmf=x=>String(Math.round(x*10)/10).replace('.',',');
+const ft=s=>{s=Math.round(s);const h=s/3600|0,m=s%3600/60|0;return h?`${h}:${pad(m)}:${pad(s%60)}`:`${m}:${pad(s%60)}`};
+const pt=v=>{const p=v.trim().split(/[:.\s]+/).map(Number);if(p.some(isNaN)||p.length<2||p.length>3||p.slice(1).some(x=>x>59))return null;return p.length===3?p[0]*3600+p[1]*60+p[2]:p[0]>=10?p[0]*60+p[1]:p[0]*3600+p[1]*60};
+let S={d:50,mode:'goal',t:{},rd:'42.195',rt:'4:38:15',strat:'0',temp:22,start:{},kg:84,gg:25,gh:60,sw:'500'},G={};
+try{S=Object.assign(S,JSON.parse(localStorage.getItem('zaamin')||'{}'))}catch(e){}
+if(!D[S.d])S.d=50;
+const outAt=k=>{k=Math.max(0,Math.min(25,k))*5;const i=Math.min(124,k|0);return OUT[i]+(k-i)*(OUT[i+1]-OUT[i])};
+const cost=g=>g>0?1+9*g:Math.max(.86,1+1.6*g);
+function course(d){const L=D[d].L,n=Math.round(L*10),e=G[d]||Array.from({length:n+1},(_,i)=>outAt(Math.min(i,n-i)/10)),c=[];
+ for(let i=0;i<n;i++){const a=Math.max(0,i-2),b=Math.min(n,i+3);c.push(cost((e[b]-e[a])/((b-a)*100)))}
+ return{L,n,e,c,avg:c.reduce((a,b)=>a+b)/n}}
+function weights(d,C){let w=C.c.slice();if(+d===50)for(let k=0;k<9;k++){const a=CP[k]*10,b=CP[k+1]*10,q=C.c.slice(a,b).reduce((x,y)=>x+y);for(let i=a;i<b;i++)w[i]=C.c[i]/q*FR[k]}
+ w=w.map((x,i)=>x*(1+S.strat*.03*(1-2*i/C.n)));const s=w.reduce((a,b)=>a+b);return w.map(x=>x/s)}
+const REF=course.call(null,50).avg;
+function predict(d){const t=pt(S.rt);if(!t)return null;const m=t*Math.pow(42.195/S.rd,1.06),h=1+Math.max(0,S.temp-18)*.004;
+ const k=+d===50?1.42:Math.pow(D[d].L/42.195,1.06)*course(d).avg/REF*1.42/Math.pow(50/42.195,1.06);return{t:m*k*h,lo:m*k*h*(1.33/1.42),hi:m*k*h*(1.72/1.42)}}
+const defT=d=>D[d].def||Math.round((predict(d)||{t:9000}).t/300)*300;
+function make(){const d=S.d,C=course(d),w=weights(d,C),pr=S.mode==='pred'?predict(d):null,T=pr?pr.t:(S.t[d]||defT(d)),cum=[0];w.forEach(x=>cum.push(cum.at(-1)+x*T));
+ const at=k=>{const q=Math.max(0,Math.min(C.n,k/C.L*C.n)),i=Math.min(C.n-1,q|0);return cum[i]+(q-i)*(cum[i+1]-cum[i])},el=k=>{const q=Math.max(0,Math.min(C.n,k/C.L*C.n)),i=Math.min(C.n-1,q|0);return C.e[i]+(q-i)*(C.e[i+1]-C.e[i])};
+ const part=(a,b)=>{let g=0,l=0,p=el(a);for(let i=Math.floor(a*10)+1;i<=Math.ceil(b*10-1e-6);i++){const e=el(Math.min(b,i/10));e>p?g+=e-p:l+=p-e;p=e}const s=(g-l)/(b-a);return{a,b,g,l,e0:el(a),e1:el(b),t:at(b)-at(a),p:(at(b)-at(a))/(b-a),end:at(b),c:s>22?'up':s<-22?'down':'flat'}};
+ let a=0;const segs=D[d].seg.map(s=>{const r={...part(a,s[0]),n:s[1],h:s[2]};a=s[0];return r}),kms=[];for(let k=0;k<C.L-.01;k++)kms.push(part(k,Math.min(C.L,k+1)));
+ const st=S.start[d]||D[d].st,s0=st.split(':');const clock=s=>{const m=Math.round((+s0[0]*60+ +s0[1])+s/60);return pad((m/60|0)%24)+':'+pad(m%60)};
+ // fuel: carry the carb debt from stop to stop, pay it in whole gels
+ let eaten=0;const stops=D[d].aid.map((k,i,A)=>{const t=at(k),nx=A[i+1]?at(A[i+1]):T,left=T-t;const need=S.gh*Math.max(0,nx-900)/3600;let n=left<900?0:Math.max(0,Math.min(2,Math.round((need-eaten)/S.gg)));eaten+=n*S.gg;return{k,t,n,ml:Math.round((nx-t)/3600*ml()/50)*50}});
+ return{d,C,T,pr,at,el,segs,kms,clock,st,stops,eaten,tot:part(0,C.L)}}
+const ml=()=>Math.max(350,Math.min(900,S.kg*6+(S.temp-15)*18));
+function chart(P){const W=Math.max(300,$('ch').clientWidth),H=W<600?330:400,l=36,r=10,t=44,b1=H-130,b2=H-24,L=P.C.L,X=k=>l+k/L*(W-l-r),e=P.C.e,mn=Math.min(...e)-40,mx=Math.max(...e)+10,Y=v=>t+(mx-v)/(mx-mn)*(b1-t);let o='';
+ const step=mx-mn>400?200:100;for(let v=Math.ceil((mn+20)/step)*step;v<mx;v+=step)o+=`<line x1="${l}" x2="${W-r}" y1="${Y(v)}" y2="${Y(v)}" stroke="var(--ridge2)"/><text x="${l-5}" y="${Y(v)+4}" text-anchor="end">${v}</text>`;
+ const pts=(a,b)=>{const q=[];for(let k=a;k<b;k+=.1)q.push(k);q.push(b);return q.map(k=>X(k).toFixed(1)+','+Y(P.el(k)).toFixed(1)).join(' ')};
+ P.kms.forEach(k=>o+=`<polygon points="${X(k.a)},${b1} ${pts(k.a,k.b)} ${X(k.b)},${b1}" fill="var(--${k.c})" fill-opacity=".55"/>`);
+ o+=`<polyline points="${pts(0,L)}" fill="none" stroke="var(--on)" stroke-width="2.5" stroke-linejoin="round"/>`;
+ P.segs.forEach((s,i)=>{if(i)o+=`<line x1="${X(s.a)}" x2="${X(s.a)}" y1="30" y2="${b1}" stroke="var(--on2)" stroke-dasharray="2 4"/>`;if(X(s.b)-X(s.a)>27)o+=`<text class="pc" x="${(X(s.a)+X(s.b))/2}" y="22" text-anchor="middle" ${W<600?'style="font-size:15px"':''}>${ft(s.p)}</text>`});
+ P.stops.forEach(s=>o+=`<circle cx="${X(s.k)}" cy="${b1}" r="${W<600?4:5}" stroke="var(--on)" stroke-width="2" fill="var(--${s.n?'gel':'ridge'})"/>`);
+ const av=P.T/L,dv=P.kms.map(k=>k.p-av),M=Math.max(60,...dv),N=Math.min(-30,...dv),yb=v=>b1+32+(M-v)/(M-N)*(b2-b1-36);
+ o+=`<text x="${l}" y="${b1+22}">мин/км к среднему ${ft(av)}</text><text x="${l-5}" y="${yb(M)+8}" text-anchor="end">+${ft(M)}</text><text x="${l-5}" y="${yb(N)}" text-anchor="end">−${ft(-N)}</text>`;
+ P.kms.forEach((k,i)=>o+=`<rect x="${X(k.a)+.8}" width="${Math.max(1,X(k.b)-X(k.a)-1.6)}" y="${Math.min(yb(0),yb(dv[i]))}" height="${Math.max(1,Math.abs(yb(0)-yb(dv[i])))}" fill="var(--${k.c})"/>`);
+ const ks=L>30?(W<600?10:5):L>12?5:1;for(let k=0;k<=L;k+=ks)o+=`<text x="${X(k)}" y="${H-5}" text-anchor="${k===L?'end':'middle'}">${k}</text>`;
+ $('ch').innerHTML=`<svg viewBox="0 0 ${W} ${H}" height="${H}" role="img" aria-label="Профиль высоты и темп по километрам, подробности в таблице ниже">${o}<line id="gl" y1="28" y2="${b2}" stroke="var(--on)" visibility="hidden"/></svg><div id="tip" hidden></div>`;
+ const sv=$('ch').firstChild,mv=ev=>{const x=ev.clientX-sv.getBoundingClientRect().left,k=Math.max(0,Math.min(L-.01,(x-l)/(W-l-r)*L)),q=P.kms[k|0];$('gl').setAttribute('x1',X(k));$('gl').setAttribute('x2',X(k));$('gl').setAttribute('visibility','visible');const T=$('tip');T.hidden=false;T.innerHTML=`<b>${kmf(k)} км, ${Math.round(P.el(k))} м</b><br>темп ${ft(q.p)}<br>с начала ${ft(P.at(k))}<br>на часах ${P.clock(P.at(k))}`;T.style.left=Math.max(0,Math.min(W-190,x>W/2?x-202:x+12))+'px'};
+ sv.onpointermove=mv;sv.onpointerdown=mv;sv.onpointerleave=()=>{$('tip').hidden=true;$('gl').setAttribute('visibility','hidden')}}
+let cur;
+function render(){const P=cur=make(),d=D[S.d];try{localStorage.setItem('zaamin',JSON.stringify(S))}catch(e){}
+ $('dist').innerHTML=[50,21,10,5].map(k=>`<button class="b" id="d${k}" data-d="${k}" aria-pressed="${k==S.d}">${D[k].n}</button>`).join('');
+ $('mGoal').setAttribute('aria-pressed',S.mode==='goal');$('mPred').setAttribute('aria-pressed',S.mode==='pred');$('goal').hidden=S.mode!=='goal';$('pred').hidden=S.mode!=='pred';
+ $('tHint').textContent=`средний темп ${ft(P.T/d.L)} /км`;const ch=d.chips||[.85,.95,1.05,1.2,1.4].map(x=>Math.round(defT(S.d)*x/300)*300).filter((x,i,a)=>x<=d.lim&&a.indexOf(x)===i);
+ $('chips').innerHTML=ch.map(t=>`<button class="b" data-t="${t}" aria-pressed="${t===P.T}">${ft(t).replace(/^(\d+:\d\d):00$/,'$1')}</button>`).join('');
+ $('pHint').textContent=P.pr?`Разброс у бегунов такого уровня: от ${ft(P.pr.lo)} до ${ft(P.pr.hi)}.`:S.mode==='pred'?'Введи время, например 4:38:15.':'';
+ $('rl').textContent=(P.pr?'Прогноз':'План')+' на финиш, '+d.n;$('fin').textContent=ft(P.T);const sp=d.lim-P.T;
+ $('facts').innerHTML=`<div><small>Средний темп</small><b>${ft(P.T/d.L)}</b></div><div><small>Финиш на часах</small><b>${P.clock(P.T)}</b></div><div><small>${sp>=0?'Запас до лимита':'Не хватает до лимита'}</small><b class="${sp<0?'bad':''}">${ft(Math.abs(sp))}</b></div>`;
+ $('cut').textContent=(+S.d===50?`Разворот на 25 км за ${ft(P.at(25))}. В 2026 году туда надо было успеть за 4:00:00, на 2027 время не объявлено. `:'')+`Старт ${P.st}${S.start[S.d]?'':d.st26?' как в 2026, на 2027 ещё не объявлен':' условный, время не объявлено'}.`;
+ chart(P);$('cn').textContent=`${G[S.d]?'Профиль из твоего GPX':'Профиль приблизительный'}: набор ${Math.round(P.tot.g)} м, у организатора ${d.off} м. Числа сверху: темп участка. Коснись графика, чтобы увидеть время в любой точке.`;
+ $('legs').innerHTML=P.segs.map(s=>`<div class="lg"><div class="post">${kmf(s.a)}–${kmf(s.b)}</div><div><h3>${s.n}</h3><p class="sm">${s.h}</p></div><div class="n"><span class="${s.c}">${ft(s.p)}</span></div><div class="n tot">${ft(s.end)}</div></div>`).join('');
+ const mk=S.d==50?[5,10,14,20,25,30,36,40,43,46,50]:S.d==21?[5,10.5,15,20,21.1]:S.d==10?[2.5,5,7.5,10]:[2.5,5];
+ $('card').textContent=[`Zaamin Ultra, ${d.n}`,`Цель ${ft(P.T)}, старт ${P.st}`,'','Участок              км         темп    итого',...P.segs.map(s=>s.n.padEnd(20)+(kmf(s.a)+'–'+kmf(s.b)).padEnd(11)+ft(s.p).padStart(5)+ft(s.end).padStart(9)),'','Отметки: '+mk.map(k=>kmf(k)+' км '+ft(P.at(k))).join(', '),'Гели: '+(P.stops.filter(s=>s.n).map(s=>s.k+' км'+(s.n>1?' ×'+s.n:'')).join(', ')||'не нужны')].join('\n');
+ const ng=P.stops.reduce((a,s)=>a+s.n,0),h=P.T/3600;
+ $('ff').innerHTML=`<div><small>Гелей на дистанции</small><b>${ng}</b></div><div><small>Углеводов в час</small><b>${Math.round(P.eaten/h)} г</b></div><div><small>Воды в час</small><b>≈ ${Math.round(ml()/50)*50} мл</b></div>`;
+ $('fr').innerHTML=P.stops.map(s=>`<tr class="${s.n?'':''}"><td><b>${s.k} км</b></td><td>${ft(s.t)}</td><td>${P.clock(s.t)}</td><td>${s.n?(s.n>1?s.n+' геля':'1 гель')+' + вода':'вода'}</td><td>≈ ${s.ml} мл</td></tr>`).join('');
+ $('fn').textContent=`Натрий: около ${Math.round(S.sw*h/100)*100} мг на всю дистанцию, считая изотоник и гели. Часть гелей можно заменить едой с пунктов. Расчёт ориентировочный: проверь количество на длинных тренировках и пей по жажде.`;
+ $('kr').innerHTML=P.kms.map((k,i)=>`<tr class="${mk.includes(k.b)||(S.d==50&&k.b===25)?'k':''}"><td>${kmf(k.b)}</td><td>${Math.round(k.e0)}→${Math.round(k.e1)}</td><td><i style="background:var(--${k.c})"></i>+${Math.round(k.g)} / −${Math.round(k.l)}</td><td><b>${ft(k.p)}</b></td><td>${ft(k.end)}</td><td>${P.clock(k.end)}</td></tr>`).join('');
+ $('ct').textContent=`${d.txt} ${d.day[0].toUpperCase()+d.day.slice(1)}, лимит ${ft(d.lim)}, пунктов питания: ${d.aid.length}.`;$('gear').hidden=S.d!=50;$('gr').hidden=!G[S.d]}
+function inputs(){$('target').value=ft(S.t[S.d]||defT(S.d));$('target').removeAttribute('aria-invalid');for(const k of['rd','rt','strat','temp','kg','gg','gh','sw'])$(k).value=S[k];$('start').value=S.start[S.d]||D[S.d].st}
+$('dist').onclick=e=>{const b=e.target.closest('[data-d]');if(b){S.d=+b.dataset.d;$('gs').textContent='';inputs();render();$('d'+S.d).focus()}};
+$('chips').onclick=e=>{const b=e.target.closest('[data-t]');if(b){S.t[S.d]=+b.dataset.t;inputs();render()}};
+$('mGoal').onclick=()=>{S.mode='goal';render()};$('mPred').onclick=()=>{S.mode='pred';render()};
+$('target').oninput=e=>{const t=pt(e.target.value),ok=t&&t/D[S.d].L>150&&t/D[S.d].L<1500;e.target.setAttribute('aria-invalid',!ok);if(ok){S.t[S.d]=t;render()}else $('tHint').textContent='Введи время как ч:мм:сс, например 6:50:00'};
+for(const k of['rd','rt','strat'])$(k).oninput=e=>{S[k]=e.target.value;render()};$('sw').oninput=e=>{S.sw=e.target.value;render()};
+for(const k of['temp','kg','gg','gh'])$(k).oninput=e=>{const v=e.target.valueAsNumber,ok=v>=+e.target.min&&v<=+e.target.max;e.target.setAttribute('aria-invalid',!ok);if(ok){S[k]=v;render()}};
+$('start').oninput=e=>{if(e.target.value){S.start[S.d]=e.target.value;render()}};
+document.querySelector('nav').onclick=e=>{const g=e.target.dataset.go;if(g)$(g).scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})};
+$('copy').onclick=()=>{const ok=()=>{$('cd').textContent='Скопировано';setTimeout(()=>$('cd').textContent='',2000)},fb=()=>{const r=document.createRange();r.selectNodeContents($('card'));const s=getSelection();s.removeAllRanges();s.addRange(r);$('cd').textContent='Текст выделен, скопируй его вручную'};try{navigator.clipboard.writeText($('card').textContent).then(ok,fb)}catch(e){fb()}};
+$('gpx').onchange=async e=>{const f=e.target.files[0];if(!f)return;try{const x=new DOMParser().parseFromString(await f.text(),'text/xml'),p=[...x.getElementsByTagNameNS('*','trkpt'),...x.getElementsByTagNameNS('*','rtept')].map(n=>{const el=n.getElementsByTagNameNS('*','ele')[0];return[+n.getAttribute('lat'),+n.getAttribute('lon'),el?+el.textContent:NaN]}).filter(a=>!isNaN(a[2]));
+ if(p.length<20)throw'В файле нет точек с высотой.';const c=[0],R=Math.PI/180;for(let i=1;i<p.length;i++){const a=p[i-1],b=p[i];c.push(c[i-1]+6371*Math.hypot((b[0]-a[0])*R,(b[1]-a[1])*R*Math.cos(a[0]*R)))}
+ const L=D[S.d].L,q=c.at(-1);if(Math.abs(q/L-1)>.12)throw`В треке ${kmf(q)} км, а выбрана дистанция ${D[S.d].n}. Выбери нужную дистанцию или другой файл.`;
+ const n=Math.round(L*10),raw=[];let j=1;for(let i=0;i<=n;i++){const k=i/n*q;while(j<p.length-1&&c[j]<k)j++;const u=(k-c[j-1])/(c[j]-c[j-1]||1);raw.push(p[j-1][2]+u*(p[j][2]-p[j-1][2]))}
+ G[S.d]=raw.map((_,i)=>{const s=raw.slice(Math.max(0,i-1),i+2);return s.reduce((a,b)=>a+b)/s.length});$('gs').textContent=`Готово: ${kmf(q)} км, профиль пересчитан.`;render()}catch(er){$('gs').textContent=typeof er==='string'?er:'Не удалось прочитать файл. Нужен GPX с высотами.'}e.target.value=''};
+$('gr').onclick=()=>{delete G[S.d];$('gs').textContent='Вернул профиль по умолчанию.';render()};
+let rz;addEventListener('resize',()=>{clearTimeout(rz);rz=setTimeout(()=>chart(cur),120)});
+inputs();render();
+</script>
+</body></html>
